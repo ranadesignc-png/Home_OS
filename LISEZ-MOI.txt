@@ -1,0 +1,10 @@
+HOME OS 3.0 – iPhone 16
+
+1. Héberger le contenu de ce dossier sur un hébergement HTTPS statique (GitHub Pages, par exemple).
+2. Ouvrir l’adresse avec Safari sur l’iPhone.
+3. Partager > Sur l’écran d’accueil.
+4. Les données sont conservées dans le stockage local du navigateur. Exporter régulièrement une sauvegarde JSON depuis Réglages.
+
+Nouveautés V3 : identité Home OS, interface neon glass affinée, liste de courses manuelle et automatique depuis les seuils de stock, partage natif de la liste, dates d’expiration indicatives, navigation dédiée.
+
+Le ticket photo reste enregistré localement. La saisie des lignes est manuelle dans cette version : aucun OCR automatique n’est annoncé. Les données V2 utilisent la même clé de stockage local pour permettre leur reprise sur le même navigateur/appareil.
